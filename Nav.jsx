@@ -1,0 +1,2 @@
+import {Link,NavLink} from 'react-router-dom'; import {Search,Clapperboard,UserRound} from 'lucide-react';
+export default function Nav(){return <header className="nav"><Link className="brand" to="/">M<span>B</span><b> MARPUL BALOXH</b></Link><nav><NavLink to="/">Home</NavLink><NavLink to="/movies">Movies</NavLink><NavLink to="/series">Series</NavLink><a href="/#genres">Categories</a></nav><div className="nav-actions"><Link aria-label="Search" to="/search"><Search/></Link><Link aria-label="Account" to="/account"><UserRound/></Link></div></header>}
